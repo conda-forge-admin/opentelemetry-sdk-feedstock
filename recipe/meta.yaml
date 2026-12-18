@@ -22,7 +22,7 @@ requirements:
     - typing_extensions >=4.5.0
     - python >={{ python_min }}
     - opentelemetry-api ==1.46.1
-    - opentelemetry-semantic-conventions ==0.67b1
+    - opentelemetry-semantic-conventions ==0.67b2
     - typing-extensions >=4.5.0
     # - typing_extensions >=4.5.0
     # - pyyaml >=6.0
